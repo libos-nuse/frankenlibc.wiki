@@ -1,0 +1,15 @@
+- tests/ctor calls destructor twice
+ - maybe frankenlibc's one and (linux) musl's one
+- tests/cat returns 0 but isn't working
+ - stdin isn't working
+- rethink explode/implode approach
+ - some musl files (arch/arm/src/__set_thread_area.c and src/thread/__set_thread_area.c) conflict during this process
+ - this should give more clean patch for musl to support arch/lkl
+- no network support on linux
+ - virtio for both case ? (netbsd/linux)
+ - lkl/linux#32 (https://github.com/lkl/linux/issues/32)
+- build librumpuser before buildrump.sh
+ - so that non-netbsd kernel can include header files before its build
+- more apps
+ - iproute2?
+ - nginx?
