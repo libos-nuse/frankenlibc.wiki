@@ -2,6 +2,7 @@
  - maybe frankenlibc's one and (linux) musl's one
 - tests/cat returns 0 but isn't working
  - stdin isn't working
+- delete stub codes in arch/lkl/kernel/rump.c etc
 - rethink explode/implode approach
  - some musl files (arch/arm/src/__set_thread_area.c and src/thread/__set_thread_area.c) conflict during this process
  - this should give more clean patch for musl to support arch/lkl
