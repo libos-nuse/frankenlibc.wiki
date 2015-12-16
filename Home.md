@@ -1,1 +1,1 @@
-Welcome to the frankenlibc wiki!
+- Test status [![Circle CI](https://circleci.com/gh/libos-nuse/frankenlibc.svg?style=svg)](https://circleci.com/gh/libos-nuse/frankenlibc)
