@@ -3,10 +3,12 @@
 - ~~tests/cat returns 0 but isn't working~~
  - ~~stdin isn't working~~
 - delete stub codes in arch/lkl/kernel/rump.c etc
-- delete rump_syscalls.h related code
+- ~~delete rump_syscalls.h related code~~
 - rethink explode/implode approach
  - some musl files (arch/arm/src/__set_thread_area.c and src/thread/__set_thread_area.c) conflict during this process
  - this should give more clean patch for musl to support arch/lkl
+- cleanup musl/configure
+ - reduce LKL_EXCLUDE as much as possible
 - no network support on linux
  - virtio for both case ? (netbsd/linux)
  - lkl/linux#32 (https://github.com/lkl/linux/issues/32)
@@ -15,5 +17,6 @@
  - ~~(resolved by looking at librumpuser/ directly~~
 - more apps
  - iproute2?
- - nginx?
+ - nginx? => ready except virtio-net ?
 - cross toolchain for $(ARCH)-rumprun-linux ?
+- rexec with virtio
