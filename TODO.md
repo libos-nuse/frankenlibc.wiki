@@ -9,14 +9,14 @@
  - this should give more clean patch for musl to support arch/lkl
 - cleanup musl/configure
  - reduce LKL_EXCLUDE as much as possible
-- no network support on linux
+- ~~no network support on linux~~
  - virtio for both case ? (netbsd/linux)
- - lkl/linux#32 (https://github.com/lkl/linux/issues/32)
+ - ~~lkl/linux#32 (https://github.com/lkl/linux/issues/32)~~
 - ~~build librumpuser before buildrump.sh~~
  - ~~so that non-netbsd kernel can include header files before its build~~
  - ~~(resolved by looking at librumpuser/ directly~~
 - more apps
  - iproute2?
- - nginx? => ready except virtio-net ?
+ - ~~nginx? => ready except virtio-net ?~~ 
 - cross toolchain for $(ARCH)-rumprun-linux ?
-- rexec with virtio
+- ~~rexec with virtio~~
